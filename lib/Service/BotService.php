@@ -57,6 +57,7 @@ class BotService {
 			'en' => 'English',
 			'de' => 'Deutsch: Du',     // Informal German
 			'de_DE' => 'Deutsch: Sie', // Formal German
+			'pl' => 'Polski' // Polish
 		];
 		
 		$langName = $languageNames[$lang] ?? $lang;
