@@ -40,6 +40,7 @@ class BotProvisioner {
         'en' => 'English',
         'de' => 'Deutsch: Du',     // Informal German  
         'de_DE' => 'Deutsch: Sie', // Formal German
+        'pl' => 'Polski', // Polski
     ];
 
     public function __construct(
