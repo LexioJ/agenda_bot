@@ -14,5 +14,6 @@ class Bot {
 		'en',        // English
 		'de',        // German informal "Du" (NEW - following Nextcloud standard)
 		'de_DE',     // German formal "Sie" (NEW - explicit formal variant)
+		'pl', 		// Polish
 	];
 }
